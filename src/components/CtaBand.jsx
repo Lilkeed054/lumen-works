@@ -1,27 +1,28 @@
-import { Link } from 'react-router-dom'
+import Magnetic from "./Magnetic";
+import { Arrow } from "./Icons";
 
-export default function CtaBand({
-  title = 'Ready to Build Something Great?',
-  text = "Tell us about your business and let's create a digital solution that helps you move forward.",
-  primary = { label: 'Start a Project', to: '/contact' },
-  secondary = { label: 'Contact Us', to: '/contact' },
-}) {
+export default function CtaBand() {
   return (
-    <section className="section section--sm">
+    <section className="section cta-section">
       <div className="container">
-        <div className="cta-band">
-          <h2 className="h2">{title}</h2>
-          <p className="lead measure">{text}</p>
-          <div className="cta-band__actions">
-            <Link to={primary.to} className="btn btn--primary btn--lg">
-              {primary.label}
-            </Link>
-            <Link to={secondary.to} className="btn btn--ghost-light btn--lg">
-              {secondary.label}
-            </Link>
+        <div className="cta-band reveal">
+          <div className="cta-glow cta-glow-1" />
+          <div className="cta-glow cta-glow-2" />
+          <div className="cta-inner">
+            <span className="eyebrow eyebrow-light">Let&rsquo;s begin</span>
+            <h2>Your Next Big Idea Deserves to Be Digital.</h2>
+            <p>
+              Let&rsquo;s build something meaningful together. Tell us about your business and what
+              you want to achieve.
+            </p>
+            <Magnetic>
+              <a href="#contact" className="btn-lw btn-lw-light">
+                Start a Project <Arrow size={16} />
+              </a>
+            </Magnetic>
           </div>
         </div>
       </div>
     </section>
-  )
+  );
 }
