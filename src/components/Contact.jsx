@@ -10,7 +10,7 @@ const SERVICES = [
 
 const BUDGETS = ["Under $1,000", "$1,000 – $3,000", "$3,000 – $8,000", "$8,000+", "To be discussed"];
 
-const EMAIL = "hello@lumenworks.co.zw";
+const EMAIL = "lumenworks.zw";
 
 const initial = {
   name: "",
@@ -86,19 +86,19 @@ export default function Contact() {
                 </span>
                 <span>
                   <small>Based in</small>
-                  Harare, Zimbabwe — working with clients internationally
+                  Zimbabwe — working with clients internationally
                 </span>
               </div>
             </div>
 
             <div className="contact-socials reveal" style={{ "--d": "0.24s" }}>
-              <a href="https://www.linkedin.com/company/lumenworks" target="_blank" rel="noreferrer noopener">
+              <a href="https://www.linkedin.com/company/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                 LinkedIn
               </a>
-              <a href="https://www.instagram.com/lumenworks" target="_blank" rel="noreferrer noopener">
+              <a href="https://www.instagram.com/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                 Instagram
               </a>
-              <a href="https://www.facebook.com/lumenworks" target="_blank" rel="noreferrer noopener">
+              <a href="https://www.facebook.com/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                 Facebook
               </a>
             </div>

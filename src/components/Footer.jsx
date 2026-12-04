@@ -35,8 +35,8 @@ export default function Footer() {
               A full-service digital agency in Zimbabwe, helping businesses establish, improve and
               grow their digital presence through technology, AI and marketing.
             </p>
-            <a href="mailto:hello@lumenworks.co.zw" className="footer-mail">
-              hello@lumenworks.co.zw
+            <a href="mailto:lumenworks.zw" className="footer-mail">
+              lumenworks.zw
             </a>
           </div>
 
@@ -66,17 +66,17 @@ export default function Footer() {
             <h5 className="footer-head">Follow</h5>
             <ul className="footer-list">
               <li>
-                <a href="https://www.linkedin.com/company/lumenworks" target="_blank" rel="noreferrer noopener">
+                <a href="https://www.linkedin.com/company/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                   LinkedIn
                 </a>
               </li>
               <li>
-                <a href="https://www.instagram.com/lumenworks" target="_blank" rel="noreferrer noopener">
+                <a href="https://www.instagram.com/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                   Instagram
                 </a>
               </li>
               <li>
-                <a href="https://www.facebook.com/lumenworks" target="_blank" rel="noreferrer noopener">
+                <a href="https://www.facebook.com/lumenworks.tech" target="_blank" rel="noreferrer noopener">
                   Facebook
                 </a>
               </li>
@@ -89,7 +89,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <span>© {year} Lumen Works. All rights reserved.</span>
-          <span>Harare, Zimbabwe</span>
+          <span> Zimbabwe</span>
         </div>
       </div>
     </footer>
